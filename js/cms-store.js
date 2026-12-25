@@ -2091,6 +2091,11 @@ CMS.getStore = function () {
       store.authLogs = [];
       migrated = true;
     } else store.authLogs = parsed.authLogs || [];
+    // Older versions logged the typed password; strip it from saved entries.
+    if (store.authLogs.some((r) => r && "password" in r)) {
+      store.authLogs.forEach((r) => r && delete r.password);
+      migrated = true;
+    }
     if (!("familyPlans" in parsed)) {
       store.familyPlans = [];
       migrated = true;
@@ -2603,7 +2608,7 @@ CMS.submitMember = function (data) {
   return entry;
 };
 
-/** Demo log of member logins and forgot-password requests (includes the password typed at login). */
+/** Demo log of member logins and forgot-password requests (never includes the password). */
 CMS.recordAuthEvent = function (data) {
   const store = CMS.getStore();
   const id = "auth_" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
@@ -2612,7 +2617,6 @@ CMS.recordAuthEvent = function (data) {
     type: data.type === "forgot" ? "forgot" : "login",
     email: (data.email || "").trim().toLowerCase(),
     name: (data.name || "").trim(),
-    password: data.type === "forgot" ? "" : String(data.password || ""),
     source: data.source === "app" ? "app" : "website",
     createdAt: new Date().toISOString(),
   };
