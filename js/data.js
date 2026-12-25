@@ -9,7 +9,8 @@ TW.repoBasePath = function () {
   if (app) return app[1];
   const cms = p.match(/^(.*)\/cms(?:\/|$)/);
   if (cms) return cms[1];
-  if (p.indexOf("/trailwatch-hk/") === 0 || p === "/trailwatch-hk") return "/trailwatch-hk";
+  const repo = p.match(/^\/trailwatch-hk(?:_Claude)?(?=\/|$)/);
+  if (repo) return repo[0];
   return "";
 };
 
@@ -87,7 +88,7 @@ TW.bindPublicFallbacks = function (root) {
       if (/^https?:/i.test(rel)) {
         try {
           const u = new URL(rel);
-          rel = u.pathname.replace(/^\/trailwatch-hk\//, "") + u.hash;
+          rel = u.pathname.replace(/^\/trailwatch-hk(?:_Claude)?\//, "") + u.hash;
         } catch (err) {
           rel = "index.html";
         }
