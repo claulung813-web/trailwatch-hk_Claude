@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
-  <link rel="stylesheet" href="css/v3.css?v=1" />
+  <link rel="stylesheet" href="css/v3.css?v=2" />
 </head>
 <body>
   <div id="app-header"></div>
@@ -17,7 +17,6 @@
     <div class="container">
       <h2 class="v3-h2 sm" data-i18n="v3_about_h"></h2><p class="v3-motto" data-i18n="v3_motto"></p><p class="lede" style="margin:0 0 20px" data-i18n="v3_about_p"></p>
       <div class="v3-grid3"><article class="v3-info" id="ctc"><img src="assets/v3/dragons-back.webp" alt="" /><div><h3 data-i18n="v3_ft_ctc"></h3><p data-i18n="v3_ctc_p"></p></div></article><article class="v3-info" id="mytree"><img src="assets/v3/tai-mo-shan.webp" alt="" /><div><h3 data-i18n="footer_mytree_title"></h3><p data-i18n="v3_tree_p"></p></div></article><article class="v3-info" id="backyard"><img src="assets/v3/lion-rock.webp" alt="" /><div><h3 data-i18n="v3_ft_backyard"></h3><p data-i18n="v3_back_p"></p></div></article></div>
-      <details class="v3-more" style="margin-top:20px"><summary data-i18n="v3_more_about"></summary><div class="legal-prose" id="aboutBody"></div></details>
       <section class="v3-sec"><h2 class="v3-h2 sm" data-i18n="v3_sup2_h"></h2><p class="lede" style="margin:12px 0 18px" data-i18n="v3_sup2_p"></p>
         <div class="v3-grid3"><article class="v3-sup"><h3 data-i18n="v3_donate"></h3><p data-i18n="v3_sd"></p><a href="donate.html" data-i18n="v3_open"></a></article><article class="v3-sup"><h3 data-i18n="v3_vol"></h3><p data-i18n="v3_sv"></p><a href="donate.html#volunteer" data-i18n="v3_open"></a></article><article class="v3-sup"><h3 data-i18n="v3_gift"></h3><p data-i18n="v3_sg"></p><a href="donate.html#gift" data-i18n="v3_open"></a></article></div></section>
       <section class="v3-grid2 v3-faqrow">
@@ -33,20 +32,11 @@
   <script src="js/live-routes.js"></script>
   <script src="js/cms-store.js"></script>
   <script src="js/app.js"></script>
-  <script src="js/v3.js?v=1"></script>
+  <script src="js/v3.js?v=2"></script>
   <script>
     document.documentElement.lang = TW.getLang() === "zh" ? "zh-Hant" : "en";
     initShell("about");
     const zh = TW.getLang() === "zh";
-    const paras = [
-      TW.t("about_p1"),
-      TW.t("about_p2"),
-      TW.t("about_p3"),
-      TW.t("about_p4"),
-    ];
-    document.getElementById("aboutBody").innerHTML = paras
-      .map((p) => `<p>${p}</p>`)
-      .join("");
     const c = typeof TW.getSiteContent === "function" ? TW.getSiteContent() : {};
     const email = c.contactEmail || "info@trailwatch.hk";
     document.getElementById("cEmail").textContent = email;

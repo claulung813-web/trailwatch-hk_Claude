@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css?v=20260828j" />
-  <link rel="stylesheet" href="css/v3.css?v=1" />
+  <link rel="stylesheet" href="css/v3.css?v=2" />
 </head>
 <body>
   <div id="app-header"></div>
@@ -22,7 +22,7 @@
           <form class="v3-form" id="donateForm" novalidate>
             <div class="v3-chips" id="freqToggle"><button type="button" class="chip active" data-freq="once" data-i18n="v3_once"></button><button type="button" class="chip" data-freq="monthly" data-i18n="v3_monthly"></button></div>
             <p class="l" data-i18n="v3_amount"></p>
-            <div class="v3-chips" id="amtChips"><button type="button" class="chip" data-amt="100">HK$100</button><button type="button" class="chip active" data-amt="300">HK$300</button><button type="button" class="chip" data-amt="500">HK$500</button><button type="button" class="chip" data-amt="1000">HK$1,000</button><input class="v3-amt" type="number" id="customAmt" min="1" step="1" inputmode="numeric" data-i18n-placeholder="v3_amt_ph" data-i18n-aria="v3_amt_ph" /></div>
+            <div class="v3-chips" id="amtChips"><button type="button" class="chip" data-amt="100">HK$100</button><button type="button" class="chip active" data-amt="300">HK$300</button><button type="button" class="chip" data-amt="500">HK$500</button><button type="button" class="chip" data-amt="1000">HK$1,000</button></div>
             <input class="form-input" id="receiptName" type="text" data-i18n-placeholder="v3_receipt" data-i18n-aria="v3_receipt" autocomplete="name" data-req /><input class="form-input" id="receiptEmail" type="email" data-i18n-placeholder="v3_email" data-i18n-aria="v3_email" autocomplete="email" data-req />
             <p class="l" data-i18n="v3_pay"></p>
             <div class="v3-chips" id="payMethods"><button type="button" class="chip active" data-pay="card" data-i18n="v3_card"></button><button type="button" class="chip" data-pay="fps" data-i18n="donate_pay_fps"></button><button type="button" class="chip" data-pay="payme" data-i18n="donate_pay_payme"></button></div>
@@ -31,7 +31,7 @@
       </section>
       <section class="support-panel" id="panel-volunteer" hidden>
         <h2 class="v3-h2 sm" data-i18n="v3_vol"></h2><p class="lede" id="intro-volunteer" data-i18n="v3_v_sub2"></p>
-        <div class="v3-formgrid"><img id="img-volunteer" src="assets/v3/hiker.webp" alt="" />
+        <div class="v3-formgrid"><img id="img-volunteer" src="assets/v3/volunteers.webp" alt="" />
           <form class="v3-form" id="volunteerForm" novalidate><p class="v3-desc" style="margin:0" data-i18n="v3_vlead"></p>
             <div class="v3-chips" id="volType"><button type="button" class="chip active" data-v="Trail clean-up" data-i18n="v3_v1"></button><button type="button" class="chip" data-v="Outreach" data-i18n="v3_v2"></button><button type="button" class="chip" data-v="Citizen science" data-i18n="v3_v3"></button></div>
             <p class="v3-small" style="margin:0" data-i18n="v3_v1p"></p><p class="v3-small" style="margin:0" data-i18n="v3_v2p"></p><p class="v3-small" style="margin:0" data-i18n="v3_v3p"></p>
@@ -57,7 +57,7 @@
   <script src="js/live-routes.js"></script>
   <script src="js/cms-store.js"></script>
   <script src="js/app.js?v=20261017a"></script>
-  <script src="js/v3.js?v=1"></script>
+  <script src="js/v3.js?v=2"></script>
   <script>
     document.documentElement.lang = TW.getLang() === "zh" ? "zh-Hant" : "en";
     const TITLES = { donate: ["v3_d_h", "v3_d_sub"], volunteer: ["v3_vol", "v3_v_sub2"], gift: ["v3_gift", "v3_g_sub"] };
@@ -91,16 +91,11 @@
       });
     }
     let amount = 300, freq = "once", payMethod = "card", volType = "Trail clean-up", plan = "Individual HK$300";
-    chips("amtChips", "amt", (v) => { amount = +v; document.getElementById("customAmt").value = ""; });
+    chips("amtChips", "amt", (v) => { amount = +v; });
     chips("freqToggle", "freq", (v) => (freq = v));
     chips("payMethods", "pay", (v) => (payMethod = v));
     chips("volType", "v", (v) => (volType = v));
     chips("giftPlan", "v", (v) => (plan = v));
-    document.getElementById("customAmt").addEventListener("input", (e) => {
-      const v = parseInt(e.target.value, 10);
-      amount = v > 0 ? v : 300;
-      document.querySelectorAll("#amtChips .chip").forEach((c) => c.classList.toggle("active", !(v > 0) && c.dataset.amt === "300"));
-    });
     if (TW.isLoggedIn() && TW.user) {
       ["receiptName", "volName", "giftFrom"].forEach((id) => (document.getElementById(id).value = TW.user.name || ""));
       ["receiptEmail", "volEmail"].forEach((id) => (document.getElementById(id).value = TW.user.email || ""));
