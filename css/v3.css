@@ -133,7 +133,11 @@ body :is(h1, h2, h3, h4), .page-title, .section-head h2 { color: var(--ink); let
 .trail-card-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .trail-card-actions .btn { height: 40px; font-size: 14px; border-radius: 12px; padding: 0 12px; }
 .v3-cat { font-size: 12.5px; font-weight: 700; margin: 0; }
-.v3-cat-ic { position: absolute; left: 8px; top: 8px; width: 40px; height: 40px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 18px; }
+.v3-cat-ic { position: absolute; left: 8px; top: 8px; width: 40px; height: 40px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+.v3-cat-ic svg { width: 33px; height: 33px; }
+.v3-cat-ic .k, .v3-mpin .k, .v3-types i .k { fill: #fff; }
+.v3-mpin { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #fff; border: 1.5px solid var(--ink); }
+.v3-mpin svg { width: 26px; height: 26px; }
 
 .v3-themes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .v3-theme { position: relative; height: 340px; border-radius: 22px; overflow: hidden; color: #fff; display: flex; align-items: flex-end; padding: 20px; }
@@ -528,8 +532,10 @@ body > main.page { flex: 1 0 auto; width: 100%; min-height: 0; }
 .v3-repform > .btn { margin-top: 20px; }
 .v3-types { display: flex; flex-wrap: wrap; gap: 6px 0; }
 .v3-types button { width: 84px; border: 0; background: none; padding: 6px 4px; font-size: 11.5px; font-weight: 600; line-height: 1.2; color: var(--ink); display: flex; flex-direction: column; align-items: center; gap: 6px; }
-.v3-types i { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 17px; }
-.v3-types [aria-checked="true"] i { background: var(--c); box-shadow: 0 0 0 2px var(--ink); }
+.v3-types i { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: var(--c); }
+.v3-types i svg { width: 23px; height: 23px; }
+.v3-types [aria-checked="true"] i { background: var(--c); color: #fff; box-shadow: 0 0 0 2px var(--ink); }
+.v3-types [aria-checked="true"] i .k { fill: var(--c); }
 .v3-drop { min-height: 88px; margin-top: 18px; border: 1.5px dashed #d3d1c8; border-radius: 14px; background: var(--cream); display: grid; place-items: center; font-size: 14px; font-weight: 500; color: var(--ink-2); cursor: pointer; }
 .v3-drop:focus-visible { outline: 2px solid var(--teal); }
 .v3-drop span { display: flex; align-items: center; gap: 14px; }
@@ -583,7 +589,33 @@ body > main.page { flex: 1 0 auto; width: 100%; min-height: 0; }
 .v3-prof .pills { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .v3-prem { display: inline-block; background: var(--gold); color: var(--ink); font-size: 11.5px; font-weight: 700; border-radius: 12px; padding: 4px 10px; }
 .v3-badgepill { font-size: 12px; font-weight: 600; color: var(--ink-2); }
-.v3-badgepill > span > span { font-size: 14px !important; }
+.v3-badgepill > span, #settingsBadge { display: inline-flex; align-items: center; gap: 6px; }
+.v3-bart { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex: none; }
+.v3-bart img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.v3-bart.disc { border-radius: 50%; color: #fff; }
+.v3-bart.disc svg { width: 100%; height: 100%; }
+#viewBadges { max-width: 704px; margin-inline: auto; }
+#viewBadges .profile-subview-head { display: flex; flex-flow: row nowrap; align-items: baseline; justify-content: space-between; margin: 0; }
+#viewBadges h2 { font-size: 28px; font-weight: 700; margin: 0; }
+#badgePicker .lede { font-size: 15px; margin: 14px 0 16px; }
+#badgePicker h3 { font-size: 15px; font-weight: 600; color: var(--ink); margin: 24px 0 8px; }
+#badgePicker h3 + .v3-small { margin: 0 0 8px; }
+.v3-btabs { display: flex; gap: 8px; }
+.v3-btabs button { height: 36px; padding: 0 14px; border-radius: 14px; border: 1px solid #e4e0d6; background: #fff; color: var(--ink); font-size: 13px; font-weight: 500; }
+.v3-btabs button.on { background: var(--teal); border-color: var(--teal); color: #fff; }
+.v3-badges { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.v3-badge { position: relative; min-height: 145px; padding: 16px 10px 14px; border: 1px solid #e4e0d6; border-radius: 16px; background: #fff; color: var(--ink); display: flex; flex-direction: column; align-items: center; text-align: center; font: inherit; }
+.v3-badge .v3-bart { width: 48px; height: 48px; }
+.v3-badge b { font-size: 14px; font-weight: 600; line-height: 1.25; margin: 10px 0 6px; }
+.v3-badge small { font-size: 11.5px; line-height: 1.3; color: var(--ink-2); }
+.v3-badge.on { background: #edf7f5; border: 1.5px solid var(--teal); }
+.v3-badge .star { position: absolute; right: 6px; top: 6px; width: 18px; height: 17px; fill: none; stroke: #3a3a3a; stroke-width: 1.25; }
+.v3-badge.on .star { fill: #ffd500; }
+.v3-badge i { display: block; width: 100%; height: 4px; margin-top: auto; border-radius: 2px; background: #e4e0d6; overflow: hidden; }
+.v3-badge i u { display: block; height: 100%; background: var(--teal); }
+.v3-badge small:not(:last-child) { margin-bottom: 8px; }
+.v3-badge .n { align-self: flex-start; font-size: 11.5px; color: var(--ink-2); margin-top: 5px; }
+.v3-badge em { font-style: normal; font-size: 11px; font-weight: 600; color: var(--teal); margin-top: auto; }
 .v3-row .avatar-sm { flex: none; }
 .profile-preview-empty { font-size: 13.5px; color: var(--ink-2); background: #fff; border-radius: 18px; padding: 16px; margin: 0; }
 #viewGroups .profile-preview-grid, .v3-list > section > div:last-child { display: block; }
@@ -814,6 +846,7 @@ body > main.page { flex: 1 0 auto; width: 100%; min-height: 0; }
   .v3-comment > div { flex-wrap: wrap; }
   .v3-repform, .v3-ghcard { padding: 20px 18px; }
   .v3-types { display: grid; grid-template-columns: repeat(5, 1fr); }
+  .v3-badges { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .v3-types button { width: auto; font-size: 10.5px; }
   .v3-ghcard > img { height: 190px; }
   .v3-ghcard .page-title { font-size: 27px; }

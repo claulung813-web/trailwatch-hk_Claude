@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="css/styles.css?v=20261116a" />
-  <link rel="stylesheet" href="css/v3.css?v=1" />
+  <link rel="stylesheet" href="css/v3.css?v=3" />
 </head>
 <body class="page-explore">
   <div id="app-header"></div>
@@ -140,7 +140,7 @@
   <script src="js/cms-store.js?v=20261116a"></script>
   <script src="js/hikes.js?v=20260828d"></script>
   <script src="js/app.js?v=20261116a"></script>
-  <script src="js/v3.js?v=1"></script>
+  <script src="js/v3.js?v=3"></script>
   <script>
     document.documentElement.lang = TW.getLang() === "zh" ? "zh-Hant" : "en";
     initShell("explore");
@@ -682,9 +682,9 @@
         if (r.lat == null || r.lng == null) return;
         const icon = L.divIcon({
           className: "",
-          html: `<div style="background:#d64545;color:white;padding:4px 8px;border-radius:8px;font-weight:700;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.25)">⚠</div>`,
-          iconSize: [28, 28],
-          iconAnchor: [14, 14],
+          html: `<span class="v3-mpin" style="color:${TW.v3.cat(r).pin}">${TW.v3.cat(r).icon}</span>`,
+          iconSize: [36, 36],
+          iconAnchor: [18, 18],
         });
         const href = "incident-detail.html?id=" + encodeURIComponent(r.id || r.sourceId || "");
         incMarkers.push(

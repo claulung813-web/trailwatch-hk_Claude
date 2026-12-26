@@ -41,6 +41,9 @@
       v3_transport_p: "Check KMB, Citybus or the MTR app for the stops nearest the start and end before you set off.", v3_notes_p: "Check the weather and Hong Kong Observatory warnings before you go. Carry water and tell someone your route.",
       v3_sup_h: "Resources", v3_sup_sub: "About us, support, and answers stay on the web. Reporting an incident still happens in the app.", v3_about_h: "About us", v3_motto: "Enjoy · Share · Protect · Develop", v3_about_p: "The mobile app TrailWatch lets people track their hikes, share incidents, and take part in caring for Hong Kong’s countryside.",
       v3_ctc_p: "A Parks and Trails programme that invites hikers to complete themed trail challenges and record their journeys in TrailWatch.", v3_tree_p: "Tree-planting and tree-guardian activities that connect hiking with countryside restoration.", v3_back_p: "Neighbourhood trails on the urban fringe — short walks that bring nature closer to home.",
+      v3_badges: "Badges", v3_bd_earned: "Earned", v3_bd_prog: "In progress", v3_bd_earned_p: "Feature one badge to show beside your name.", v3_bd_prog_p: "Keep going. These badges are still open.",
+      v3_bg_geo: "Geographical", v3_bg_geo_p: "Peaks, waterfalls, reservoir circuits, ancient trails", v3_bg_dist: "Distance milestones", v3_bg_four: "Four long trails", v3_bg_over: "Overseas tracking", v3_bg_host: "Hike organizing", v3_bg_inc: "Incident reporting", v3_bg_vol: "Volunteering", v3_bg_photo: "Photos uploading", v3_bg_don: "Donations", v3_bg_env: "Environmental care",
+      v3_bd_peaks: "Reach the summit on a logged hike.", v3_bd_waterfalls: "Pass the waterfall on a logged hike.", v3_bd_reservoir: "Finish one full reservoir circuit.", v3_bd_ancient: "Walk a listed ancient trail.", v3_bd_distance: "Record {n} km of hiking.", v3_bd_four_trails: "Finish every stage of the {name} Trail.", v3_bd_overseas: "Log hikes outside Hong Kong.", v3_bd_group_org: "Host group hikes for other people.", v3_bd_incidents: "Submit reports about incidents.", v3_bd_volunteer: "Join trail volunteering.", v3_bd_photos: "Upload photos from a hike.", v3_bd_donation: "Donate any amount to TrailWatch.", v3_bd_env_care: "Help clean up the countryside.",
       v3_sup2_h: "Support TrailWatch", v3_sup2_p: "Donations, volunteering, and gift subscriptions each have their own page.", v3_vol: "Volunteer", v3_gift: "Gift a subscription", v3_sd: "Support trails, nature education, and conservation. Choose an amount and send a receipt by email.", v3_sv: "Trail clean-ups, outreach, and citizen science with Parks and Trails.", v3_sg: "Give someone a year of TrailWatch Premium — by email, or pay at checkout.", v3_open: "Open",
       v3_faq_p: "Answers about Premium, tracking, offline maps, and incident reports.", v3_fq1: "What are the features of TrailWatch Premium?", v3_fa1: "Annual Premium includes unlimited photo storage and unlimited local and offline maps.", v3_fq2: "How much does TrailWatch Premium cost?", v3_fa2: "Individual is HK$300 per year. Family is HK$950 per year for up to 4 people.", v3_fq3: "How does TrailWatch follow up on an incident report?", v3_fa3: "Follow-up applies to reports made with Incident Report in the app, after they are reviewed.", v3_faq_all: "All questions",
       v3_contact_p: "Questions about the charity, MyTree, or the website come here. Safety alerts during a hike go through the app.", v3_email: "Email", v3_message: "Message", v3_send: "Send",
@@ -94,6 +97,9 @@
       v3_transport_p: "出發前請用九巴、城巴或港鐵 App 查看最接近起點及終點的車站。", v3_notes_p: "出發前請留意天氣及天文台警告，帶備足夠食水，並告知他人你的路線。",
       v3_sup_h: "資源", v3_sup_sub: "關於我們、支持方式及常見問題都在網頁。舉報事故仍在 App 進行。", v3_about_h: "關於我們", v3_motto: "享受 · 分享 · 保護 · 發展", v3_about_p: "TrailWatch 手機 App 讓大家追蹤行程、分享事故，一同守護香港郊野。",
       v3_ctc_p: "Parks and Trails 計劃，邀請行山人士完成主題山徑挑戰，並以 TrailWatch 記錄旅程。", v3_tree_p: "植樹及護樹活動，把行山與郊野復修連繫起來。", v3_back_p: "市區邊緣的社區山徑，短途郊遊讓自然更貼近生活。",
+      v3_badges: "徽章", v3_bd_earned: "已獲得", v3_bd_prog: "進行中", v3_bd_earned_p: "選擇一個徽章，展示於你的名稱旁。", v3_bd_prog_p: "繼續努力，以下徽章仍待完成。",
+      v3_bg_geo: "地理", v3_bg_geo_p: "山峰、瀑布、環塘路線、古道", v3_bg_dist: "距離里程碑", v3_bg_four: "四大長途徑", v3_bg_over: "海外追蹤", v3_bg_host: "主辦聯誼行山", v3_bg_inc: "事故報告", v3_bg_vol: "義工服務", v3_bg_photo: "上載相片", v3_bg_don: "捐款", v3_bg_env: "環境關懷",
+      v3_bd_peaks: "在記錄行程中登上山頂。", v3_bd_waterfalls: "在記錄行程中途經瀑布。", v3_bd_reservoir: "完成一次環塘路線。", v3_bd_ancient: "走畢指定古道。", v3_bd_distance: "累積記錄 {n} 公里。", v3_bd_four_trails: "完成{name}所有路段。", v3_bd_overseas: "在香港境外記錄行程。", v3_bd_group_org: "為其他山友主辦聯誼行山。", v3_bd_incidents: "提交事故報告。", v3_bd_volunteer: "參與山徑義工服務。", v3_bd_photos: "上載行山相片。", v3_bd_donation: "捐款支持 TrailWatch。", v3_bd_env_care: "協助清潔郊野。",
       v3_sup2_h: "支持 TrailWatch", v3_sup2_p: "捐款、義工及禮贈訂閱各有專頁。", v3_vol: "義工", v3_gift: "禮贈訂閱", v3_sd: "支持山徑、自然教育及保育。選擇金額，收據以電郵發出。", v3_sv: "與 Parks and Trails 一同清潔山徑、外展及參與公民科學。", v3_sg: "送上一年 TrailWatch Premium：以電郵送出或於結帳付款。", v3_open: "開啟",
       v3_faq_p: "關於 Premium、追蹤、離線地圖及事故報告的解答。", v3_fq1: "TrailWatch Premium 有甚麼功能？", v3_fa1: "全年 Premium 包括無限相片儲存，以及無限本地及離線地圖。", v3_fq2: "TrailWatch Premium 收費多少？", v3_fa2: "個人每年 HK$300；家庭每年 HK$950，最多 4 人。", v3_fq3: "TrailWatch 如何跟進事故報告？", v3_fa3: "經 App「事故報告」提交的報告，審閱後會作出跟進。", v3_faq_all: "所有問題",
       v3_contact_p: "有關機構、MyTree 或網站的查詢可在此提出。行山期間的安全警報請用 App。", v3_email: "電郵", v3_message: "訊息", v3_send: "傳送",
@@ -357,21 +363,93 @@
       <p class="v3-small">${esc(date || "")}</p><p class="v3-desc">${esc(TW.tt(r, "snippet"))}</p></div></article>`;
   };
 
-  const CAT = { waste: ["#d98a1f", "🗑"], tree: ["#c0392b", "🌲"], carcass: ["#a32d2a", "🦴"], vandalism: ["#a23bbd", "🖌"], suspicious: ["#2f6fb0", "🔍"], river: ["#2f6fb0", "💧"], concrete: ["#6b6a66", "🧱"], marine: ["#1d7f98", "🌊"], danger: ["#bb3532", "⚠️"], others: ["#6b6a66", "❗"] };
+  /* Incident icons: exact vectors from the "Map pins" page of the Figma file. */
+  const PIN = {
+    waste: ['#F79009', '<svg viewBox="276 36 40 40" fill="none" aria-hidden="true"><rect x="289.062" y="51.0735" width="14.5639" height="17.1224" fill="currentColor"/><rect x="285.913" y="45.724" width="20.8618" height="3.34955" fill="currentColor"/><rect x="294.769" y="41.3745" width="3.14896" height="3.34955" fill="currentColor"/></svg>'],
+    tree: ['#09804A', '<svg viewBox="356 36 40 40" fill="none" aria-hidden="true"><path d="M370.992 70.0915L372.912 58.6396L375.878 70.0915H370.992Z" fill="currentColor"/><path d="M371.759 48.1917L382.152 41.4872L385.407 53.6865L371.759 48.1917Z" fill="currentColor"/><path d="M369.379 54.6687L379.773 47.9643L383.028 60.1635L369.379 54.6687Z" fill="currentColor"/><path d="M366.82 60.9958L377.214 54.2913L380.469 66.4906L366.82 60.9958Z" fill="currentColor"/></svg>'],
+    carcass: ['#C81414', '<svg viewBox="36 116 40 40" fill="none" aria-hidden="true"><circle cx="51.9745" cy="127.496" r="4.03487" fill="currentColor"/><circle cx="64.5035" cy="140.026" r="4.03487" fill="currentColor"/><circle cx="47.4965" cy="131.975" r="4.03487" fill="currentColor"/><circle cx="60.0255" cy="144.504" r="4.03487" fill="currentColor"/><rect x="52.3516" y="128.945" width="14.8483" height="5.48743" transform="rotate(45 52.3516 128.945)" fill="currentColor"/></svg>'],
+    vandalism: ['#6945B6', '<svg viewBox="116 116 40 40" fill="none" aria-hidden="true"><rect x="129.427" y="131.56" width="11.753" height="16.9765" fill="currentColor"/><rect x="131.124" y="123.464" width="8.61883" height="6.7906" fill="currentColor"/><rect x="139.482" y="124.769" width="7.8353" height="3.13412" fill="currentColor"/></svg>'],
+    suspicious: ['#F79009', '<svg viewBox="196 116 40 40" fill="none" aria-hidden="true"><circle cx="213.905" cy="132.66" r="11.4503" fill="currentColor"/><rect x="222.866" y="142.41" width="9.44647" height="2.40515" transform="rotate(45 222.866 142.41)" fill="currentColor"/><path d="M212.485 135.384V135.218C212.489 134.444 212.562 133.829 212.703 133.372C212.848 132.914 213.053 132.547 213.318 132.269C213.583 131.987 213.906 131.729 214.286 131.494C214.547 131.331 214.78 131.154 214.985 130.962C215.194 130.765 215.359 130.547 215.479 130.308C215.598 130.064 215.658 129.793 215.658 129.494C215.658 129.156 215.579 128.863 215.421 128.616C215.263 128.368 215.049 128.175 214.78 128.039C214.515 127.902 214.218 127.834 213.889 127.834C213.585 127.834 213.297 127.9 213.024 128.032C212.754 128.161 212.53 128.357 212.351 128.622C212.175 128.883 212.077 129.214 212.056 129.616H209.774C209.795 128.804 209.992 128.124 210.364 127.577C210.74 127.03 211.235 126.62 211.851 126.347C212.47 126.073 213.154 125.936 213.902 125.936C214.718 125.936 215.436 126.079 216.055 126.366C216.679 126.652 217.164 127.06 217.51 127.59C217.861 128.116 218.036 128.74 218.036 129.462C218.036 129.949 217.957 130.385 217.799 130.769C217.645 131.154 217.425 131.496 217.139 131.795C216.852 132.094 216.513 132.361 216.12 132.596C215.773 132.81 215.489 133.032 215.267 133.263C215.049 133.493 214.887 133.765 214.78 134.077C214.677 134.384 214.624 134.765 214.62 135.218V135.384H212.485ZM213.6 139.384C213.216 139.384 212.885 139.247 212.607 138.974C212.329 138.7 212.19 138.367 212.19 137.974C212.19 137.589 212.329 137.26 212.607 136.987C212.885 136.713 213.216 136.577 213.6 136.577C213.981 136.577 214.31 136.713 214.588 136.987C214.87 137.26 215.011 137.589 215.011 137.974C215.011 138.235 214.944 138.472 214.812 138.685C214.684 138.899 214.513 139.07 214.299 139.198C214.09 139.322 213.857 139.384 213.6 139.384Z" class="k"/></svg>'],
+    river: ['#76CA3D', '<svg viewBox="276 116 40 40" fill="none" aria-hidden="true"><path d="M282.698 135.721C282.875 135.885 283.596 136.608 283.951 136.876C284.306 137.143 284.849 137.499 285.204 137.61C285.559 137.72 286.102 137.743 286.457 137.655C286.813 137.569 287.355 137.249 287.711 136.996C288.066 136.744 288.609 136.199 288.964 135.873C289.318 135.547 289.862 134.975 290.217 134.694C290.572 134.413 291.115 134.023 291.47 133.889C291.825 133.755 292.368 133.689 292.723 133.751C293.079 133.815 293.621 134.096 293.977 134.332C294.332 134.568 294.875 135.095 295.23 135.418C295.585 135.741 296.128 136.321 296.483 136.614C296.838 136.907 297.381 137.33 297.736 137.486C298.091 137.642 298.634 137.752 298.989 137.714C299.345 137.675 299.887 137.434 300.243 137.216C300.598 136.998 301.141 136.492 301.496 136.174C301.851 135.854 302.394 135.269 302.749 134.966C303.104 134.663 303.647 134.211 304.002 134.034C304.357 133.857 304.901 133.702 305.255 133.716C305.611 133.73 306.153 133.93 306.509 134.129C306.864 134.329 307.407 134.81 307.762 135.122C308.117 135.435 308.837 136.162 309.015 136.333" stroke-width="3" stroke="currentColor"/><path d="M282.698 128.497C282.875 128.661 283.596 129.384 283.951 129.652C284.306 129.92 284.849 130.275 285.204 130.386C285.559 130.497 286.102 130.519 286.457 130.432C286.813 130.345 287.355 130.026 287.711 129.773C288.066 129.521 288.609 128.976 288.964 128.649C289.318 128.323 289.862 127.751 290.217 127.47C290.572 127.189 291.115 126.799 291.47 126.666C291.825 126.532 292.368 126.465 292.723 126.528C293.079 126.591 293.621 126.872 293.977 127.108C294.332 127.344 294.875 127.871 295.23 128.195C295.585 128.518 296.128 129.098 296.483 129.391C296.838 129.684 297.381 130.107 297.736 130.262C298.091 130.418 298.634 130.529 298.989 130.49C299.345 130.452 299.887 130.21 300.243 129.992C300.598 129.774 301.141 129.269 301.496 128.95C301.851 128.631 302.394 128.046 302.749 127.742C303.104 127.44 303.647 126.987 304.002 126.81C304.357 126.633 304.901 126.479 305.255 126.493C305.611 126.506 306.153 126.706 306.509 126.906C306.864 127.105 307.407 127.587 307.762 127.899C308.117 128.211 308.837 128.938 309.015 129.11" stroke-width="3" stroke="currentColor"/><path d="M282.698 142.778C282.875 142.942 283.596 143.665 283.951 143.933C284.306 144.2 284.849 144.556 285.204 144.667C285.559 144.777 286.102 144.8 286.457 144.712C286.813 144.626 287.355 144.306 287.711 144.053C288.066 143.801 288.609 143.256 288.964 142.93C289.318 142.604 289.862 142.032 290.217 141.751C290.572 141.47 291.115 141.08 291.47 140.946C291.825 140.812 292.368 140.746 292.723 140.808C293.079 140.872 293.621 141.153 293.977 141.389C294.332 141.625 294.875 142.152 295.23 142.475C295.585 142.798 296.128 143.378 296.483 143.671C296.838 143.964 297.381 144.387 297.736 144.543C298.091 144.699 298.634 144.809 298.989 144.771C299.345 144.732 299.887 144.491 300.243 144.272C300.598 144.055 301.141 143.549 301.496 143.231C301.851 142.911 302.394 142.326 302.749 142.023C303.104 141.72 303.647 141.267 304.002 141.091C304.357 140.914 304.901 140.759 305.255 140.773C305.611 140.787 306.153 140.987 306.509 141.186C306.864 141.385 307.407 141.867 307.762 142.179C308.117 142.491 308.837 143.219 309.015 143.39" stroke-width="3" stroke="currentColor"/></svg>'],
+    concrete: ['#475569', '<svg viewBox="356 116 40 40" fill="none" aria-hidden="true"><rect x="362.341" y="136.888" width="12.2927" height="7.5122" fill="currentColor"/><rect x="377.366" y="136.888" width="12.2927" height="7.5122" fill="currentColor"/><rect x="369.854" y="127.6" width="12.2927" height="7.5122" fill="currentColor"/></svg>'],
+    marine: ['#294BB1', '<svg viewBox="36 196 40 40" fill="none" aria-hidden="true"><ellipse cx="59.8536" cy="216" rx="12.1464" ry="9.10977" fill="currentColor"/><path d="M50.8148 216L41.981 210.258V221.742L50.8148 216Z" fill="currentColor"/><rect x="63.4478" y="212.504" width="5.78564" height="1.54431" transform="rotate(45 63.4478 212.504)" class="k"/><rect x="67.5388" y="213.595" width="5.78564" height="1.54431" transform="rotate(135 67.5388 213.595)" class="k"/></svg>'],
+    danger: ['#DF2020', '<svg viewBox="116 196 40 40" fill="none" aria-hidden="true"><path d="M136 203L148 224H124L136 203Z" fill="currentColor"/><rect x="134.8" y="209.8" width="2.4" height="8" class="k"/><circle cx="136" cy="221.1" r="1.5" class="k"/></svg>'],
+    others: ['#F0A818', '<svg viewBox="196 196 40 40" fill="none" aria-hidden="true"><circle cx="216.796" cy="214.902" r="13.1427" fill="currentColor"/><rect x="215.596" y="207.8" width="2.4" height="8" class="k"/><circle cx="216.796" cy="219.1" r="1.5" class="k"/></svg>'],
+  };
+  const CAT = { waste: "#d98a1f", tree: "#c0392b", carcass: "#a32d2a", vandalism: "#a23bbd", suspicious: "#2f6fb0", river: "#2f6fb0", concrete: "#6b6a66", marine: "#1d7f98", danger: "#bb3532", others: "#6b6a66" };
   V3.cat = function (r) {
     const id = TW.normalizeReportCategory ? TW.normalizeReportCategory(r.category) : r.category;
     let label = t("cat_" + id);
     if (label === "cat_" + id) label = r.categoryLabel || r.category || "";
-    const c = CAT[id] || CAT.others;
-    return { id, label, color: c[0], icon: c[1] };
+    const pin = PIN[id] || PIN.others;
+    return { id, label, color: CAT[id] || CAT.others, pin: pin[0], icon: pin[1] };
   };
   renderReportItem = function (r, detailHref) {
     const c = V3.cat(r);
     const href = detailHref || "incident-detail.html?id=" + encodeURIComponent(r.id || r.sourceId || "");
     const who = TW.getLang() === "zh" ? r.reporterZh || r.reporter : r.reporter || r.reporterZh;
-    return `<article class="v3-card"><a class="v3-card-img" href="${href}" tabindex="-1" aria-hidden="true"><img src="${esc(r.image || IMG + "lake.webp")}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${IMG}lake.webp'" /><span class="v3-cat-ic">${c.icon}</span></a>
+    return `<article class="v3-card"><a class="v3-card-img" href="${href}" tabindex="-1" aria-hidden="true"><img src="${esc(r.image || IMG + "lake.webp")}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${IMG}lake.webp'" /><span class="v3-cat-ic" style="color:${c.pin}">${c.icon}</span></a>
       <div class="v3-card-body"><p class="v3-cat" style="color:${c.color}">${esc(c.label)}</p><h3><a href="${href}">${esc(TW.tt(r, "title"))}</a></h3>
       <p class="v3-meta">${[who, String(r.date || "").split(" ")[0], statusLabel(r.status)].filter(Boolean).map(esc).join(" · ")}</p><p class="v3-desc">${esc(TW.tt(r, "desc"))}</p></div></article>`;
+  };
+
+  /* Badges: "Style B - Flat Material" artwork, laid out as the Web UI v3 Badges frame. */
+  const BADGE_ART = { peaks: "geographical", waterfalls: "geographical", reservoir: "geographical", ancient: "geographical", distance: "distance", four_trails: "long-trails", overseas: "overseas", group_org: "hike-host", env_care: "env-care" };
+  const BADGE_DISC = { incidents: "#2f6f8f", volunteer: "#b07a2a", photos: "#108070", donation: "#24687a" };
+  const BADGE_GROUPS = [["geo", ["peaks", "waterfalls", "reservoir", "ancient"]], ["dist", ["distance"]], ["four", ["four_trails"]], ["over", ["overseas"]], ["host", ["group_org"]], ["inc", ["incidents"]], ["vol", ["volunteer"]], ["photo", ["photos"]], ["don", ["donation"]], ["env", ["env_care"]]];
+  const MOUNTAIN = '<svg viewBox="346 358 48 48" fill="currentColor" aria-hidden="true"><path d="M359.5 389 366 378.5 370.2 384 373.4 379.6 380.5 389H359.5Z"/><circle cx="375.2" cy="376.2" r="2"/></svg>';
+  const STAR = '<svg class="star" viewBox="428 347 18 17" aria-hidden="true"><path d="M437 349 438.975 353.282 443.657 353.837 440.196 357.038 441.114 361.663 437 359.36 432.886 361.663 433.804 357.038 430.343 353.837 435.025 353.282 437 349Z"/></svg>';
+  V3.badgeArt = function (b) {
+    const src = b.image || (BADGE_ART[b.seriesId] ? IMG + "badge-" + BADGE_ART[b.seriesId] + ".webp" : "");
+    return src ? `<span class="v3-bart"><img src="${esc(src)}" alt="" /></span>` : `<span class="v3-bart disc" style="background:${BADGE_DISC[b.seriesId] || "#108070"}">${MOUNTAIN}</span>`;
+  };
+  TW.badgeIconHtml = V3.badgeArt;
+  TW.renderSelectedBadgeCard = function (wrap, nameEl) {
+    const b = nameEl && TW.resolveDashboardBadge(TW.getSelectedBadgeId());
+    if (b) nameEl.innerHTML = V3.badgeArt(b) + esc(b.name);
+  };
+  TW.renderProfileBadgeGrid = function (el, onSelect, opts) {
+    if (!el) return;
+    el._badgeOpts = opts || el._badgeOpts || {};
+    el._badgeOnSelect = onSelect;
+    const tab = el.dataset.tab === "progress" ? "progress" : "earned";
+    const series = [].concat(...TW.getDashboardBadges().categories.map((c) => c.series));
+    const cur = TW.resolveDashboardBadge(TW.getSelectedBadgeId());
+    const known = [].concat(...BADGE_GROUPS.map((g) => g[1]));
+    const groups = BADGE_GROUPS.map(([k, ids]) => ({ name: t("v3_bg_" + k), sub: k === "geo" ? t("v3_bg_geo_p") : "", list: series.filter((s) => ids.includes(s.id)) }))
+      .concat(series.filter((s) => !known.includes(s.id)).map((s) => ({ name: s.name, sub: "", list: [s] })));
+    const card = (b) => {
+      const key = "v3_bd_" + b.seriesId;
+      let text = t(key);
+      if (text === key) text = b.seriesName;
+      text = esc(text.replace("{n}", Number(b.total).toLocaleString("en-HK")).replace("{name}", b.name));
+      const inner = `${V3.badgeArt(b)}<b>${esc(b.name)}</b><small>${text}</small>`;
+      if (tab === "earned") {
+        const on = !!cur && cur.id === b.id;
+        return `<button type="button" class="v3-badge${on ? " on" : ""}" data-id="${esc(b.id)}" aria-pressed="${on}">${STAR}${inner}</button>`;
+      }
+      const km = b.seriesId === "distance" || b.seriesId === "four_trails" ? " km" : "";
+      const n = (v) => Number(v).toLocaleString("en-HK");
+      return `<div class="v3-badge">${inner}${b.hold ? `<em>${t("badge_hold")}</em>` : b.showProgress ? `<i><u style="width:${Math.round((b.progress / b.total) * 100)}%"></u></i><span class="n">${n(b.progress)}/${n(b.total)}${km}</span>` : ""}</div>`;
+    };
+    el.innerHTML = `<p class="lede">${t(tab === "earned" ? "v3_bd_earned_p" : "v3_bd_prog_p")}</p>
+      <div class="v3-btabs">${[["earned", "v3_bd_earned"], ["progress", "v3_bd_prog"]].map(([k, w]) => `<button type="button" data-btab="${k}" class="${k === tab ? "on" : ""}" aria-pressed="${k === tab}">${t(w)}</button>`).join("")}</div>` +
+      groups.map((g) => {
+        const items = [].concat(...g.list.map((s) => s.badges)).filter((b) => (b.locked || b.hold) === (tab === "progress"));
+        return items.length ? `<h3>${esc(g.name)}</h3>${g.sub ? `<p class="v3-small">${esc(g.sub)}</p>` : ""}<div class="v3-badges">${items.map(card).join("")}</div>` : "";
+      }).join("");
+    el.onclick = (e) => {
+      const tb = e.target.closest("[data-btab]"), b = e.target.closest("button[data-id]");
+      if (!tb && !b) return;
+      if (tb) el.dataset.tab = tb.dataset.btab;
+      else {
+        TW.setSelectedBadgeId(b.dataset.id);
+        if (typeof onSelect === "function") onSelect(b.dataset.id);
+        ["selectedBadge", "settingsBadge"].forEach((id) => TW.renderSelectedBadgeCard(null, document.getElementById(id)));
+      }
+      TW.renderProfileBadgeGrid(el, onSelect, el._badgeOpts);
+      el.querySelector(tb ? `[data-btab="${tb.dataset.btab}"]` : `[data-id="${b.dataset.id}"]`).focus({ preventScroll: true });
+    };
   };
 
   const HUES = ["#dcefe9", "#f6e3d3", "#dfe5f2", "#e6efd6", "#efe3f1"];
