@@ -2222,7 +2222,7 @@ CMS.getStore = function () {
       window.TW &&
       TW.LIVE_USER_ROUTES &&
       TW.LIVE_USER_ROUTES.length &&
-      (!(store.userRoutes[0] || {}).tags ||
+      ((!(store.userRoutes[0] || {}).tags && !!TW.LIVE_USER_ROUTES[0].tags) ||
         Number((store.userRoutes.find((x) => x && x.id === "ur_1122707") || {}).elevMax) !==
           Number((TW.LIVE_USER_ROUTES.find((x) => x && x.id === "ur_1122707") || {}).elevMax))
     ) {
@@ -2492,7 +2492,10 @@ CMS.getStore = function () {
             incidentMigrated = true;
           } else {
             const cur = byId[inc.id];
-            if (inc.sourceId && (!cur.desc || !cur.photos || !cur.photos.length || cur.status !== inc.status)) {
+            // Only refresh when the seed has something to add; otherwise every read would save again.
+            const noPhotos = !cur.photos || !cur.photos.length;
+            const seedHasPhotos = !!(inc.photos && inc.photos.length);
+            if (inc.sourceId && ((!cur.desc && inc.desc) || (noPhotos && seedHasPhotos) || cur.status !== inc.status)) {
               byId[inc.id] = Object.assign({}, cur, inc, {
                 staffNote: cur.staffNote || inc.staffNote,
                 staffNoteZh: cur.staffNoteZh || inc.staffNoteZh,
